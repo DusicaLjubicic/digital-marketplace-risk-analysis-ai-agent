@@ -85,7 +85,7 @@ class GitHubClient:
             for branch in data
         ]
 
-    def _fetch_commits(self, per_page: int = 30) -> list:
+    def _fetch_commits(self, per_page: int = 100) -> list:
         # Pribavlja poslednjih N commit-ova.
         data = self._get(
             f"/repos/{self.owner}/{self.repo}/commits",
